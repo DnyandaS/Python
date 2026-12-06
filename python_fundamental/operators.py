@@ -38,3 +38,14 @@ x **= 2
 print(x)
 x %= 2
 print(x)
+
+# membership operator
+a = "apple"
+print("a" in a)
+print(3 not in [1, 2, 3])
+
+# identity operator
+a = [1,2]
+b = [1,5]
+print(a is b)
+print(a is not b)
