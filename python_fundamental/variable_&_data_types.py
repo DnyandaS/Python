@@ -32,15 +32,22 @@
 # print(type(is_student))
 # print(is_student)     #bool() has two value True and False.
 
-# # tpye() tells you the data type.
+# useful functions:
+x = 10
+# tpye() -->  tells you the data type.
+print(type(x))
+# id() -->  tells you the memory address of the subject.
+print(id(x))
+# isinstance() -->  True/False check of the type.
+print(isinstance(x,str))
 
-## Multiple assignment and swapping:
-# same value to all
-a = b = c = 0
-print(a , b , c)
-# different values
-x , y = 10 , 20
-print(x , y)
-# swap
-x , y = y , x
-print(x , y)
+# ## Multiple assignment and swapping:
+# # same value to all
+# a = b = c = 0
+# print(a , b , c)
+# # different values
+# x , y = 10 , 20
+# print(x , y)
+# # swap
+# x , y = y , x
+# print(x , y)
