@@ -32,14 +32,14 @@
 # print(type(is_student))
 # print(is_student)     #bool() has two value True and False.
 
-# useful functions:
-x = 10
-# tpye() -->  tells you the data type.
-print(type(x))
-# id() -->  tells you the memory address of the subject.
-print(id(x))
-# isinstance() -->  True/False check of the type.
-print(isinstance(x,str))
+# # useful functions:
+# x = 10
+# # tpye() -->  tells you the data type.
+# print(type(x))
+# # id() -->  tells you the memory address of the subject.
+# print(id(x))
+# # isinstance() -->  True/False check of the type.
+# print(isinstance(x,str))
 
 # ## Multiple assignment and swapping:
 # # same value to all
@@ -51,3 +51,25 @@ print(isinstance(x,str))
 # # swap
 # x , y = y , x
 # print(x , y)
+
+
+### data-types:
+
+## Category	                                   Types
+# Numeric	           -->               int, float, complex 
+# Boolean	           -->               bool (True, False)
+# Text	               -->                     str
+# Sequence	           -->               list, tuple, range
+# Set	               -->                set, frozenset
+# Mapping	           -->                      dict
+# None	               -->                NoneType (None)
+
+
+z = 3 + 4j        # complex: numbers with a real and an imaginary part.
+print(z.real)
+print(z.imag)
+print(type(z))
+
+fs = frozenset([1, 2, 3, 3])  # frozenset : it is an immutable version of set.
+print(fs)
+print(type(fs))
