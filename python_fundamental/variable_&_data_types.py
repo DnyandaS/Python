@@ -1,35 +1,46 @@
-# variables and data types
+# # variables and data types
 
-name = "dnyanda"
-print(type(name))  #str() is used to convert the variable into a string.
-print(name)       # when a data type is not assigned to a variable, it's defualt data type is a string.
-# anything elnclosed in single os double quotes is a string().
-greeting = "hello world"
-print(greeting)
-greet = 'hello world'
-print(greet)
-
-
-age = int(9)
-print(type(age))
-print(age)          # int() is used to change the variable into an integer.
-# problems
-age_num = int(4.567)
-print(age_num)
-age_num2 = int(50.0)
-print(age_num2)
+# name = "dnyanda"
+# print(type(name))  #str() is used to convert the variable into a string.
+# print(name)       # when a data type is not assigned to a variable, it's defualt data type is a string.
+# # anything elnclosed in single os double quotes is a string().
+# greeting = "hello world"
+# print(greeting)
+# greet = 'hello world'
+# print(greet)
 
 
-height = float(5.4)
-print(type(height))
-print(height)       # float() is used to change the variable into a float.
-# problems
-height_2 = float(5)
-print(height_2)
+# age = int(9)
+# print(type(age))
+# print(age)          # int() is used to change the variable into an integer.
+# # problems
+# age_num = int(4.567)
+# print(age_num)
+# age_num2 = int(50.0)
+# print(age_num2)
 
 
-is_student = True
-print(type(is_student))
-print(is_student)     #bool() has two value True and False.
+# height = float(5.4)
+# print(type(height))
+# print(height)       # float() is used to change the variable into a float.
+# # problems
+# height_2 = float(5)
+# print(height_2)
 
-# tpye() tells you the data type.
+
+# is_student = True
+# print(type(is_student))
+# print(is_student)     #bool() has two value True and False.
+
+# # tpye() tells you the data type.
+
+## Multiple assignment and swapping:
+# same value to all
+a = b = c = 0
+print(a , b , c)
+# different values
+x , y = 10 , 20
+print(x , y)
+# swap
+x , y = y , x
+print(x , y)
