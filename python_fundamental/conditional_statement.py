@@ -28,3 +28,27 @@ if age >= 18 :
         print("You may enter")
 else:
     print("Recheck your age")
+
+
+# conditional(ternery), one-line, if-else:
+age = (int(input("Enter age: ")))
+status = "Adult" if age >= 18 else "Minor"
+print(status)
+
+# match case: alternative to multiple if else
+day = int(input("Enter day number: "))
+match day:
+    case 1 :
+        print("Monday")
+    case 2 :
+        print("Tuesday")
+    case 3 : 
+        print("Wednesday")
+    case 4 :
+        print("Thursday")
+    case 5 :
+        print("Friday")
+    case 6 : 
+        print("Saturday")
+    case 7 :
+        print("Sunday")
