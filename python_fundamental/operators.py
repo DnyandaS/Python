@@ -21,3 +21,20 @@ print(num1 != num2)
 print(True and False)
 print(True or False)
 print(not True)
+
+# assignment operators
+x = 10
+x += 5
+print(x)
+x -= 2
+print(x)
+x *= 3
+print(x)
+x /= 2
+print(x)
+x //= 4
+print(x)
+x **= 2
+print(x)
+x %= 2
+print(x)
