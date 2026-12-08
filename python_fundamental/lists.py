@@ -39,9 +39,26 @@ for i, x in enumerate(["a", "b"]):
 s = [1,2]
 s.append(3)
 print(s)
-s.append([8,9])
+s.append([8,9])    # adds list in list. or adds whole list as one item.
 print(s)
-s.insert(0,5)   # insert(index, value)
+s.insert(0,5)   # insert(index, value).
 print(s)
-s.extend([4,7])    # adds at the end of the list
+s.extend([4,7])    # adds at the end of the list.
 print(s)
+
+## removing items
+r = [10,20,30,40,50,60]
+r.remove(60)   # removes given item
+print(r)
+r.pop()   # removes last item
+print(r)
+r.pop(0)   # removes index
+print(r)
+r.clear()
+print(r)   # cleares the list
+
+d = [1,2,3,4,5,6]
+del d[1:3]  # deletes a slice
+print(d)
+del d[0]   # deletes by index
+print(d)
