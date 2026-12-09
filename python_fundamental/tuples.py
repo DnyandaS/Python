@@ -121,3 +121,25 @@ print(result)
 
 result = print("Hi")
 print(result)
+
+## '*' - unpacking:
+num = [10,20,30,40,50]
+a,*mid,b = num
+print(a)
+print(mid)  # creates a list
+print(b)
+
+start , *rest = num
+print(start)
+print(rest)
+
+## '**kwargs' - unpacking:
+def args_a(start, *args, **kwargs):   # args is a tuple
+    print(start)
+    print(args)
+    print(kwargs)   # creates a dict
+
+args_a(1,2,3,4,5,6)
+
+args_b = {"apple":20, "banana":30}
+args_a(1,2,3, **args_b)
