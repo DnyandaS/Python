@@ -5,6 +5,18 @@
 student = ("raj", 18, "cse", 5.0)
 print(student)
 
+## tuple method:
+num = (6,2,6,4,5,6,2)
+print(num.count(6))   # counts how many times '6' appeared in the tuple
+print(num.count(2))   # counts how many times '2' appeared in the tuple
+
+print(num.index(2))   # index() tells position of the num
+
+print(min(num))    # tells min num in the tuple
+print(max(num))    # tells max num in the tuple
+print(sum(num))    # tells sum of num
+print(sorted(num))  # sorts into a list
+
 # tuples using indexing
 fruits = ("mango", "apple", "cherry", "strawberry", "kiwi")
 print(fruits[0])
