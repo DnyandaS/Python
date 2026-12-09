@@ -110,13 +110,51 @@ print([1,5] > [1,6])   # compared the list, item by item
 
 ## copying lists
 a = [1,2,3,4]
-b = a
-b.append(5)
+b = a                # 'b' does not copy 'a', it just gives the same list a new name.
+b.append(5)          # that's why changing 'b' also changes 'a'.
 print(b)
 print(a)
+print(id(a) == id(b))     # you can check it using id(). It give 'True' for same objects but 'False' for different objects.
 
 c = [1,2,3,4]
-d = c.copy()
-d.append(5)
-print(d)
+d = c.copy()          # here 'd' copies 'c' so it creates a new list, 'c' and 'd' are different objects.
+d.append(5)           # that's why when you make changes only the new list changes.
+print(d)               
 print(c)
+print(id(c) == id(d))   # you can check it using id(). It give 'True' for same objects but 'False' for different objects.
+
+
+## nested list(2d-lists/matrices):
+m = [[1,2,3],
+     [4,5,6],
+     [7,8,9]]
+print(m[1][2])   # m[1] is the 'row' and [2] is the 'column'
+
+# to print the matrix
+for row in m:
+    for val in row:
+        print(val, end = " ")
+    print()
+
+# to create a 2d-list
+grid = [[0] * 3 for row in range(3)]
+print(grid)
+grid[0][0] = 5    # grid[row][column] = [value you wanna put in that rown/column]
+print(grid)
+# grid[2][1] = 5
+# print(grid)   # prints '5' in row-2 and column-1.
+
+## list comprehension:
+#A list comprehension is a shortcut for building a new list from an old one, in a single line.
+
+doubled = []
+for i in range(1,6):
+    doubled.append(i ** 2)   # normally how you would double the list
+print(doubled)    # prints squares from range 1 to 5.
+
+# shortcut according to list-comprehension.
+doubled = [i ** 2 for i in range(1,6)]
+print(doubled)      # prints squares from range 1 to 5.
+
+# pattern : [ what_you_want_to_store   for  item  in  some_sequence ]
+
