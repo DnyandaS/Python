@@ -62,3 +62,21 @@ for i in d.items():  # prints both, keys/values
     print(i)
 
 # cannot add or delete keys while looping itm raises a runtime error.
+
+## membership check:
+print("a" in d)  # checks only keys not values
+print(1 in d)
+print(1 in d.values())  # now it checks in values
+
+## nested dictionaries:
+colour = {"c1":{"purple":20 , "blue":50},
+          "c2":{"purple":80,"blue":70}}
+print(colour["c1"]["purple"])
+colour["c2"]["maroon"] = 10
+print(colour)
+for col,shade in colour.items():
+    print(col,shade["purple"],shade["blue"])
+
+## dictionary comprehension:
+squares = {x: x**2 for x in range(1,6)}
+print(squares) # prints numbers and their squares for range 1 to 5
