@@ -49,3 +49,16 @@ print(student)
 e = student.copy()  # shallow copy
 print(e)
 print(len(student))   # numbers of pairs
+
+## looping
+d = {"a":1, "b":2, "c":3, "d":4}
+for i in d:    # prints the keys
+    print(i)
+
+for i in d.values():   # prints the values
+    print(i) 
+
+for i in d.items():  # prints both, keys/values
+    print(i)
+
+# cannot add or delete keys while looping itm raises a runtime error.
